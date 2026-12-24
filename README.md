@@ -24,4 +24,4 @@ Run a nested project explicitly, for example:
 dotnet run --project "1768. Merge Strings Alternately/1768. Merge Strings Alternately.csproj"
 ```
 
-The root `LeetCode75.csproj` is not a consolidated runner; the nested project files are the useful entry points. Current validation consists of the sample inputs embedded in each `Program.cs`. The repository does not claim that every solution is accepted, optimal, or tested against the full online judge suite.
+The root `LeetCode75.csproj` does not build, because it picks up all five programs and finds more than one entry point. Use the nested project files. All five build with the .NET 8 SDK and give the correct answer for the sample input in their `Program.cs`. The repository does not claim that every solution is accepted, optimal, or tested against the full online judge suite.
